@@ -119,6 +119,17 @@ header {
         flex-grow: 1;
       }
 
+      .block-project-icon {
+        align-items: center;
+        aspect-ratio: 16 / 10;
+        background: var(--bauhaus-blue);
+        color: white;
+        display: flex;
+        font-size: 3rem;
+        justify-content: center;
+        margin-bottom: var(--spacing-md);
+      }
+
       .block-button {
         @include btn-style;
         align-self: flex-start;
