@@ -1,96 +1,64 @@
-<div class="content fade-in-up">
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" routerLink="/">
+      <span class="mark" data-mark="ring" aria-hidden="true"></span>Adéna Auróra
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" routerLink="/">Home</a></div>
+      <div class="nav__item"><a class="nav__link" routerLink="/bio" aria-current="page">Bio</a></div>
+      <div class="nav__item"><a class="nav__link" routerLink="/metro-map">Home projects</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="cv-english.pdf" target="_blank" rel="noopener">Download CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
 
-  <article class="bio-container">
-    <header class="bio-header">
-      <div class="selfie-frame">
-        <img src="assets/images/github-profile.jpg" alt="Portrait of Adéna Auróra Muráncsik" class="selfie-img" />
+<main id="top">
+  <section class="section" style="--h: 2; height: auto;" aria-labelledby="bio-h">
+    <div class="wrap grid grid--top">
+      <div class="span-7 stack-5">
+        <div class="section-head">
+          <h1 id="bio-h">Adéna Auróra Muráncsik</h1>
+          <p class="t-lead">Lead Software Engineer at Philips / Capsuletech in Paris, with over 15 years in web, desktop, and mobile systems.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="cv-english.pdf" target="_blank" rel="noopener">Download CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="cv-french.pdf" target="_blank" rel="noopener">Download French CV</a>
+        </div>
+
+        <div class="subpage__reveal stack-4">
+          <h2>Professional profile</h2>
+          <p class="measure">
+            I am a Lead Software Engineer at <a class="link" href="https://capsuletech.com" target="_blank" rel="noopener">Philips / Capsuletech</a> in Paris, building software for healthcare. Previously, I worked as a Solutions Architect at Silversea Monaco, shaping system architecture and helping teams deliver practical solutions.
+          </p>
+          <p class="measure">
+            Across software engineering, architecture, and design, I have worked on e-commerce platforms, internal tools, documentation, and customer-facing products. My work spans prototyping, technical specifications, budgeting, team coordination, documentation, deployment, and performance tuning.
+          </p>
+        </div>
+
+        <div class="subpage__reveal stack-4">
+          <h2>Background and community work</h2>
+          <p class="measure">
+            I learned programming and graphic design early while helping at my father's graphic design company. After university, I moved to Paris and then Nice, working in French-speaking environments, before returning to Paris.
+          </p>
+          <p class="measure">
+            In 2021 I translated <a class="link" href="https://genderdysphoria.fyi" target="_blank" rel="noopener">The Gender Dysphoria Bible</a> into Hungarian and French. I also launched <a class="link" href="https://1tpc.hu" target="_blank" rel="noopener">Egy Transz Podcast</a> and created <a class="link" href="https://genderutikalauz.hu" target="_blank" rel="noopener">Gender Útikalauz</a> in 2023, collaborating with support associations across Hungary.
+          </p>
+        </div>
+
+        <p class="subpage__reveal"><a class="link" routerLink="/">Back to portfolio</a></p>
       </div>
 
-      <h1>Adéna Auróra Muráncsik</h1>
-      <p class="subtitle">Lead Software Engineer</p>
-
-      <div class="actions">
-        <a class="btn" href="https://adena.dev/cv-english.pdf" target="_blank" rel="noopener">
-          Download CV (EN)
-        </a>
-        <a class="btn btn-secondary" href="https://adena.dev/cv-french.pdf" target="_blank" rel="noopener">
-          Télécharger CV (FR)
-        </a>
+      <div class="span-4 start-9 subpage__reveal">
+        <div class="bio__photo">
+          <img src="assets/images/web/github-profile.webp" alt="Portrait of Adéna Auróra Muráncsik" width="460" height="460">
+        </div>
       </div>
-    </header>
-
-    <section class="bio-text">
-      <p class="lead">
-        Pleased to meet you! <span [innerHTML]="'👋' | utf8EmojisToImages:'apple':16"></span>
-      </p>
-
-      <p>
-        I am a <strong>Lead Software Engineer</strong> at
-        <a href="https://capsuletech.com" target="_blank" rel="noopener">Philips / Capsuletech</a>
-        in Paris, where I build software for healthcare.
-      </p>
-
-      <p>
-        Previously, I worked as a <strong>Solutions Architect</strong> at Silversea Monaco, shaping system architecture and helping teams find practical solutions.
-      </p>
-
-      <p>
-        I have spent more than <strong>15 years</strong> building and designing products for web, desktop, and mobile. I enjoy work that connects technical decisions to real needs.
-      </p>
-
-      <hr class="divider" />
-
-      <h2>Professional Profile</h2>
-      <p>
-        Across software development, architecture, and design, I have worked on e-commerce platforms, internal tools,
-        documentation, and customer-facing products. I partner with product teams, technical leads, and stakeholders
-        to shape experiences from discovery through delivery.
-      </p>
-      <p>
-        I stay close to users and look for solutions that are clear to use, practical to build, and straightforward to maintain.
-      </p>
-      <p>
-        My work spans prototyping, technical specifications, budgeting, team coordination, documentation, deployment,
-        and performance tuning. I connect technical detail to broader product goals.
-      </p>
-
-      <h2>My Journey</h2>
-      <p>
-        I learned programming and graphic design early while helping at my father's graphic design company. After university,
-        I moved to Paris and then Nice, working in French-speaking environments. I am now back in Paris.
-      </p>
-      <p>
-        Beyond my professional work, in 2021 I translated
-        <a href="https://genderdysphoria.fyi" target="_blank" rel="noopener">The Gender Dysphoria Bible</a>
-        into Hungarian and French. This sparked my passion for community support projects.
-      </p>
-      <p>
-        I also launched <a href="https://1tpc.hu" target="_blank" rel="noopener">Egy Transz Podcast</a>,
-        sharing personal experiences and resources. In 2023, I created
-        <a href="https://genderutikalauz.hu" target="_blank" rel="noopener">Gender Útikalauz</a>,
-        a wiki-like information hub, opening doors for collaboration with support associations across Hungary.
-      </p>
-    </section>
-
-    <footer class="bio-footer">
-      <h3>Let's Chat</h3>
-      <div class="email-section">
-        Email me at <a href="mailto:&#097;&#100;&#101;&#110;&#097;&#064;&#105;&#107;&#046;&#109;&#101;" class="email-link">adena@ik.me</a>
-      </div>
-
-      <div class="jump-links">
-        <a href="https://github.com/adeeena" target="_blank" rel="noopener" aria-label="GitHub">
-          <fa-icon [icon]="faGithub"></fa-icon>
-        </a>
-        <a href="https://linkedin.com/in/adeeena" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <fa-icon [icon]="faLinkedin"></fa-icon>
-        </a>
-        <a href="https://instagram.com/adena.aurora" target="_blank" rel="noopener" aria-label="Instagram">
-          <fa-icon [icon]="faInstagram"></fa-icon>
-        </a>
-      </div>
-    </footer>
-
-  </article>
-
-</div>
+    </div>
+  </section>
+</main>

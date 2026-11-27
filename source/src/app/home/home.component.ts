@@ -1,18 +1,33 @@
-import {Component} from '@angular/core';
-import {faGithub, faInstagram, faLinkedin} from '@fortawesome/free-brands-svg-icons';
-import {faAddressCard} from '@fortawesome/free-regular-svg-icons';
-import {faMap} from '@fortawesome/free-solid-svg-icons';
+import {AfterViewInit, Component, ElementRef, OnDestroy} from '@angular/core';
+import {GsapMotionService} from '../gsap-motion.service';
 
 @Component({
-    selector: 'app-home',
-    templateUrl: './home.component.html',
-    styleUrls: ['./home.component.scss'],
-    standalone: false
+  selector: 'app-home',
+  templateUrl: './home.component.html',
+  standalone: false
 })
-export class HomeComponent {
-  faLinkedin = faLinkedin;
-  faGithub = faGithub;
-  faInstagram = faInstagram;
-  faAddressCard = faAddressCard;
-  faMap = faMap;
+export class HomeComponent implements AfterViewInit, OnDestroy {
+  private cleanup?: () => void;
+
+  constructor(
+    private el: ElementRef<HTMLElement>,
+    private motion: GsapMotionService
+  ) {}
+
+  ngAfterViewInit(): void {
+    this.motion.bootKit();
+    this.cleanup = this.motion.animateHome(this.el.nativeElement);
+  }
+
+  ngOnDestroy(): void {
+    this.cleanup?.();
+  }
+
+  jump(event: Event, id: string): void {
+    event.preventDefault();
+    const target = document.getElementById(id);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
 }

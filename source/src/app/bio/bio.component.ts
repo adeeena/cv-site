@@ -1,16 +1,25 @@
-import {Component} from '@angular/core';
-import {faGithub, faInstagram, faLinkedin} from '@fortawesome/free-brands-svg-icons';
-import {faAddressCard} from '@fortawesome/free-regular-svg-icons';
+import {AfterViewInit, Component, ElementRef, OnDestroy} from '@angular/core';
+import {GsapMotionService} from '../gsap-motion.service';
 
 @Component({
-    selector: 'app-bio',
-    templateUrl: './bio.component.html',
-    styleUrls: ['./bio.component.scss'],
-    standalone: false
+  selector: 'app-bio',
+  templateUrl: './bio.component.html',
+  standalone: false
 })
-export class BioComponent {
-  faLinkedin = faLinkedin;
-  faGithub = faGithub;
-  faInstagram = faInstagram;
-  faAddressCard = faAddressCard;
+export class BioComponent implements AfterViewInit, OnDestroy {
+  private cleanup?: () => void;
+
+  constructor(
+    private el: ElementRef<HTMLElement>,
+    private motion: GsapMotionService
+  ) {}
+
+  ngAfterViewInit(): void {
+    this.motion.bootKit();
+    this.cleanup = this.motion.animateSubpage(this.el.nativeElement);
+  }
+
+  ngOnDestroy(): void {
+    this.cleanup?.();
+  }
 }

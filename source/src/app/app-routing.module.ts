@@ -5,9 +5,10 @@ import {BioComponent} from './bio/bio.component';
 import {HomeComponent} from './home/home.component';
 
 const routes: Routes = [
-  {path: 'metro-map' , component: MetroMapComponent},
-	{path: 'bio' , component: BioComponent},
-	{path: '' , component: HomeComponent},
+  {path: 'metro-map', component: MetroMapComponent},
+  {path: 'bio', component: BioComponent},
+  {path: '', component: HomeComponent},
+  {path: '**', redirectTo: ''}
 ];
 
 @NgModule({
