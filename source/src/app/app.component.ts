@@ -82,7 +82,7 @@ export class AppComponent implements OnInit {
     if (this.reduced()) return;
 
     const word = el.querySelector<HTMLElement>('.nerd__word');
-    this.nerdSplit = word ? SplitText.create(word, { type: 'chars', mask: 'chars', aria: 'none' }) : undefined;
+    this.nerdSplit = word ? SplitText.create(word, { type: 'chars', mask: 'chars', charsClass: 'nerd__c', aria: 'none' }) : undefined;
     this.nerdTl = gsap.timeline()
       .fromTo(el, { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: 0.7, ease: 'power4.inOut' })
       .from(this.nerdSplit?.chars ?? [], { yPercent: 105, duration: 0.9, stagger: 0.07, ease: 'power4.out' }, 0.35)

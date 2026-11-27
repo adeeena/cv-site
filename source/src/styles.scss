@@ -38,9 +38,13 @@ body.nerd-locked {
 
 .nerd__word {
   margin: 0;
-  font: 800 min(30vw, 62vh)/0.9 var(--font-display);
-  letter-spacing: -0.06em;
+  font: 800 min(24vw, 56vh)/0.95 var(--font-display);
+  letter-spacing: 0.01em;
   white-space: nowrap;
+}
+
+.nerd__c-mask {
+  padding: 0.04em 0.05em 0.08em;
 }
 
 .nerd__dot {
