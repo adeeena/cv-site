@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="pill" data-motion>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -11,7 +11,7 @@
   <meta property="og:image" content="share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#f4f7fb">
+  <meta name="theme-color" content="#f4efe8">
   <link rel="canonical" href="https://adena.dev/">
   <meta name="site-kind" content="other">
   <meta name="page-type" content="service">
@@ -19,7 +19,7 @@
   <base href="/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500&family=Red+Hat+Text:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Cutive+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/system.css">
   <link rel="stylesheet" href="assets/ui/cards.css">
   <link rel="stylesheet" href="assets/motion/motion.css">
@@ -28,15 +28,16 @@
   <link rel="stylesheet" href="assets/icons/icon.css">
   <style>
     :root {
-      --p-bg: #f4f7fb; --p-surface: #e5eef8; --p-ink: #0f2342; --p-muted: #4a5d78;
-      --p-accent: #1a4b8c; --p-accent-ink: #f4f7fb; --p-action: #1a4b8c; --p-action-ink: #f4f7fb;
-      --p-inv-bg: #0f2342; --p-inv-surface: #1d304e; --p-inv-ink: #f4f7fb; --p-inv-muted: #95a0b1;
-      --p-inv-accent: #f4f7fb; --p-inv-accent-ink: #0f2342; --p-inv-action: #f4f7fb; --p-inv-action-ink: #0f2342;
-      --font-display: "Red Hat Display", system-ui, sans-serif;
-      --font-text: "Red Hat Text", system-ui, sans-serif;
-      --display-weight: 400;
-      --display-tracking: -0.025em;
-      --display-tracking-xl: -0.035em;
+      --p-bg: #f4efe8; --p-surface: #eae2d6; --p-ink: #201e1f; --p-muted: #5c5650;
+      --p-accent: #0b41c2; --p-accent-ink: #f4efe8; --p-action: #0b41c2; --p-action-ink: #f4efe8;
+      --p-inv-bg: #0b41c2; --p-inv-surface: #0a39aa; --p-inv-ink: #f4efe8; --p-inv-muted: #c8d3f3;
+      --p-inv-accent: #f4efe8; --p-inv-accent-ink: #0b41c2; --p-inv-action: #f4efe8; --p-inv-action-ink: #0b41c2;
+      --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+      --font-text: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "Cutive Mono", ui-monospace, Menlo, Consolas, monospace;
+      --display-weight: 500;
+      --display-tracking: -0.035em;
+      --display-tracking-xl: -0.05em;
     }
   </style>
   <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
@@ -46,7 +47,8 @@
 </head>
 <body>
 <!-- type: service
-     deal: hero split, palette brand navy-light-blue, type red-hat, radius soft, nav nav-split, footer footer-columns, close close-type, rhythm surface-pairs, buttons arrow, mark ring
+     design: adopted from human-md.ai's design language (Klein-blue / pink / sky paper fields, bone ground, Bricolage Grotesque + Cutive Mono, red-orange dot); original content and markup
+     deal: hero statement on Klein field, nav nav-split, footer footer-columns, close close-word, buttons pill
      moments: photo-chapters (#maps) -->
   <app-root></app-root>
 </body>

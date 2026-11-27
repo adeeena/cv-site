@@ -2,7 +2,7 @@
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top" (click)="jump($event, 'top')">Skip to content</a>
     <a class="nav__logo" href="#top" (click)="jump($event, 'top')">
-      <span class="mark" data-mark="ring" aria-hidden="true"></span>Adéna Auróra
+      Adéna Auróra<span class="brand-dot" aria-hidden="true"></span>
     </a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#experience" (click)="jump($event, 'experience')">Experience</a></div>
@@ -42,36 +42,29 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--statement" aria-labelledby="hero-h">
+  <section class="hero hero--statement ground-inverse grain" aria-labelledby="hero-h">
     <div class="wrap">
       <div class="hero-text hero__in">
         <div>
-          <h1 id="hero-h">Lead software engineer in Paris</h1>
+          <h1 id="hero-h">Lead software engineer in Paris<span class="hero__dot" aria-hidden="true"></span></h1>
           <p class="hero__lead">I build medical software at Philips / Capsuletech, with over 15 years shaping web, desktop, and mobile systems from architecture to deployment.</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="cv-english.pdf" target="_blank" rel="noopener">Download CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
             <a class="btn btn--secondary" href="cv-french.pdf" target="_blank" rel="noopener">Download French CV</a>
           </div>
-          <div class="hero__projects">
-            <p class="t-label">Community projects</p>
-            <div class="hero__project-links">
-              <a class="link" href="https://genderutikalauz.hu" target="_blank" rel="noopener">Gender Útikalauz</a>
-              <a class="link" href="https://1tpc.hu" target="_blank" rel="noopener">Egy Transz Podcast</a>
-              <a class="link" href="https://genderdysphoria.fyi" target="_blank" rel="noopener">Gender Dysphoria Bible</a>
-            </div>
-          </div>
         </div>
-        <dl class="hero__facts">
-          <div><dt>Current role</dt><dd>Philips / Capsuletech</dd></div>
-          <div><dt>Focus</dt><dd>Medical software</dd></div>
-          <div><dt>Previous</dt><dd>Silversea Monaco</dd></div>
-          <div><dt>Location</dt><dd>Paris, France</dd></div>
-        </dl>
+        <div class="hero__floor">
+          <ul class="prompt">
+            <li>lead engineer, medical software at Philips / Capsuletech, Paris.</li>
+            <li>before that: solutions architect at Silversea, Monaco.</li>
+            <li>community: <a class="link" href="https://genderutikalauz.hu" target="_blank" rel="noopener">Gender Útikalauz</a>, <a class="link" href="https://1tpc.hu" target="_blank" rel="noopener">Egy Transz Podcast</a>, <a class="link" href="https://genderdysphoria.fyi" target="_blank" rel="noopener">Gender Dysphoria Bible</a>.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section ground-surface" id="experience" aria-labelledby="experience-h">
+  <section class="section" id="experience" aria-labelledby="experience-h">
     <div class="wrap">
       <div class="section-head">
         <h2 id="experience-h">Experience in architecture and delivery</h2>
@@ -116,7 +109,7 @@
     </div>
   </section>
 
-  <section class="section" id="maps" data-moment="photo-chapters" aria-labelledby="maps-h">
+  <section class="section field field--pink grain" id="maps" data-moment="photo-chapters" aria-labelledby="maps-h">
     <div class="wrap mo-ph">
       <div class="mo-ph__head">
         <h2 id="maps-h">Home projects in code and print</h2>
@@ -141,7 +134,7 @@
     </div>
   </section>
 
-  <section class="section ground-surface" id="community" aria-labelledby="community-h">
+  <section class="section field field--sky grain" id="community" aria-labelledby="community-h">
     <div class="wrap">
       <div class="section-head">
         <h2 id="community-h">Community resources and publications</h2>
@@ -159,7 +152,7 @@
           </div>
         </a>
 
-        <a class="pub span-6 m-zoom" href="https://1tpc.hu" target="_blank" rel="noopener">
+        <a class="pub pub--flip span-6 m-zoom" href="https://1tpc.hu" target="_blank" rel="noopener">
           <div class="pub__media">
             <img class="frame__img" src="assets/images/web/1tpc.webp" alt="Egy Transz Podcast cover artwork" width="523" height="400" loading="lazy" decoding="async">
           </div>
@@ -170,7 +163,7 @@
           </div>
         </a>
 
-        <a class="pub span-6 m-zoom" href="https://genderutikalauz.hu/#/entry?id=brosura-hormonok-kitoltheto-utmutato" target="_blank" rel="noopener">
+        <a class="pub pub--flip span-6 m-zoom" href="https://genderutikalauz.hu/#/entry?id=brosura-hormonok-kitoltheto-utmutato" target="_blank" rel="noopener">
           <div class="pub__media">
             <img class="frame__img" src="assets/images/web/hormonok.webp" alt="Printed hormone therapy information leaflets" width="533" height="400" loading="lazy" decoding="async">
           </div>
@@ -196,29 +189,26 @@
   </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
+<footer class="footer closing ground-inverse grain" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Download the CV or write directly</h2>
-        <p>English and French PDF editions, or get in touch for engineering, architecture, and cartography.</p>
-      </div>
-      <div class="close__actions">
-        <a class="btn btn--primary btn--xl" href="cv-english.pdf" target="_blank" rel="noopener">Download CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-        <div class="close__direct">
-          <a class="link" href="mailto:&#097;&#100;&#101;&#110;&#097;&#064;&#105;&#107;&#046;&#109;&#101;">Email Adéna</a>
-          <a class="link" href="https://github.com/adeeena" target="_blank" rel="noopener">GitHub</a>
-          <a class="link" href="https://linkedin.com/in/adeeena" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="link" href="https://instagram.com/adena.aurora" target="_blank" rel="noopener">Instagram</a>
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">Download the CV or write directly</h2>
+          <div class="close__direct">
+            <a class="link" href="mailto:&#097;&#100;&#101;&#110;&#097;&#064;&#105;&#107;&#046;&#109;&#101;">Email Adéna</a>
+            <a class="link" href="https://github.com/adeeena" target="_blank" rel="noopener">GitHub</a>
+            <a class="link" href="https://linkedin.com/in/adeeena" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="link" href="https://instagram.com/adena.aurora" target="_blank" rel="noopener">Instagram</a>
+          </div>
         </div>
+        <a class="btn btn--primary" href="cv-english.pdf" target="_blank" rel="noopener">Download CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
+      <p class="close__word" aria-hidden="true">Adéna<span class="close__word-dot"></span></p>
     </div>
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top" (click)="jump($event, 'top')">
-            <span class="mark" data-mark="ring" aria-hidden="true"></span>Adéna Auróra
-          </a>
           <p class="footer__lede">Lead software engineer in Paris, building medical systems and maps.</p>
         </div>
         <div class="span-2 footer__col">
